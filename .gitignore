@@ -1,0 +1,14 @@
+# Gradle / build
+.gradle/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# macOS
+.DS_Store
+
+# MiniOS later
+minios.disk
